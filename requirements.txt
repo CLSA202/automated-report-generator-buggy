@@ -1,0 +1,4 @@
+flask>=2.3.0
+openpyxl>=3.1.0
+# BUG: reportlab and schedule are omitted — any code path that uses them will crash at import
+gunicorn>=21.0.0
